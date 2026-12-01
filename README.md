@@ -15,40 +15,6 @@
 </p>
 
 </div>
-<br />
-<div align="center">
-
-
-<p>
-  <strong>
-    <span>&lt;/&gt;</span>
-    <span style="font-size: 26px;">Tech Stack</span>
-  </strong>
-</p>
-
-<p>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,20:1F2937,50:F8FAFC,80:1F2937,100:0D1117&height=3&section=header&animation=blinking" width="100%" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Angular-0D1117?style=for-the-badge&logo=angular&logoColor=DD0031&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=FFFFFF&labelColor=0D1117" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-0D1117?style=for-the-badge&logo=dotnet&logoColor=8B5CF6&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/ABP_Framework-0D1117?style=for-the-badge&logo=dotnet&logoColor=8B5CF6&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/EF_Core-0D1117?style=for-the-badge&logo=dotnet&logoColor=8B5CF6&labelColor=0D1117" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248&labelColor=0D1117" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1&labelColor=0D1117" />
-</p>
-</div>
 
 <br />
 

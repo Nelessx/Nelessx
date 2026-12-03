@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:312E81,100:2563EB&height=220&section=header&text=Nelessx&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58&animation=twinkling" />
+<img src="./banner-himalaya.svg" width="100%" alt="Nelessx, Full Stack Developer" />
 
 <p>
   <a href="https://nileshkarn.com.np">
